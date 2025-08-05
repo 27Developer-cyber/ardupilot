@@ -1,0 +1,433 @@
+[33mcommit 9d166fcacc3d47c517bf3d73a9e5a2053e17b3e7[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Sat Aug 2 19:26:37 2025 +1000
+
+    autotest: add a test for driving each Rover frame
+
+[33mcommit 837ae6658bd1184659fb22a08cf9549a3d550b32[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Wed Jul 30 15:27:12 2025 +1000
+
+    autotest: loosen constrain on DO_CHANGE_SPEED
+    
+    we're really only after gross changes here, and that's taken care of by the three cases which are tested.
+    
+    CI is getting values of 82 or 83 vs what I get on my machine here.  Vagaries of race conditions getting into this state, I believe.
+
+[33mcommit 21fdace4eae99039acaed91e28428613a20b7f27[m
+Author: Willian Galvani <williangalvani@gmail.com>
+Date:   Fri Aug 1 14:28:16 2025 -0300
+
+    AP_Camera_Servo: report back zoom and focus levels
+
+[33mcommit 85a8a55611a95d4c59052f79f56744a93a9c5a63[m
+Author: David Howie <DaveHowie@github.com>
+Date:   Thu Jul 31 09:23:39 2025 -0400
+
+    RC_Channel: Add All-Vehicles value to scripting options for OPTION param.
+
+[33mcommit e789a8e62cd19a5253fa5cfe1b0a7f3e9f56fd24[m
+Author: Abhishek Shukla <abhishek.shukla@botlabdynamics.com>
+Date:   Thu Jul 31 16:31:58 2025 +0530
+
+    AP_Bootloader: BOTWINGF405 add support for the board
+
+[33mcommit 9f3b09fe7073c6bb2cf55387e81360ba4d449a03[m
+Author: Abhishek Shukla <abhishek.shukla@botlabdynamics.com>
+Date:   Thu Jul 31 16:31:13 2025 +0530
+
+    bootloaders: BOTWINGF405 add bootloader
+
+[33mcommit 12254b37a9069c998b8656a23c0c53db3f355c7a[m
+Author: Abhishek Shukla <abhishek.shukla@botlabdynamics.com>
+Date:   Thu Jul 31 16:27:46 2025 +0530
+
+    hwdef: BOTWINGF405 add hwdef and readme file
+
+[33mcommit 3d199a9bc54b52b3ad037bd16341fef5a91c9766[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 17:48:31 2025 +0930
+
+    AC_WPNav: AC_WPNav_OA: Improve function internal comments
+
+[33mcommit 8584c0efea5f43b5b832336385f9d9f25f472391[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 17:24:04 2025 +0930
+
+    AC_WPNav: AC_WPNav_OA: Update Function descriptions
+
+[33mcommit fa07ec96a90c9fb3b74adf00a9ad82284b440d51[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 17:15:18 2025 +0930
+
+    AC_WPNav: AC_WPNav_OA: Convert from cm to m
+
+[33mcommit f81c8354abc88c0b440a3e1c70ca2f471eb19fe3[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 16:37:47 2025 +0930
+
+    AC_WPNav: AC_WPNav_OA: Fix variable axis and units
+
+[33mcommit a7c6669e0bf32c8b95338cfbde64af2db8dce23f[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 12:48:43 2025 +0930
+
+    AC_WPNav: AC_Loiter: Improve function internal comments
+
+[33mcommit 8d2ee40e749d1f002a056284c40f589955238582[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 12:01:11 2025 +0930
+
+    AC_WPNav: AC_Loiter: Update Function descriptions
+
+[33mcommit ac9dc2d3e31505097683e7b6a4b0060eab926636[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 12:35:32 2025 +0930
+
+    AC_WPNav: AC_Loiter: Improve parameter descriptions
+
+[33mcommit 9a01a596e90cde39e628e29ee02803d991f2c532[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 11:39:21 2025 +0930
+
+    AC_WPNav: AC_Loiter: Convert from cm to m
+
+[33mcommit f97d4372db7129fa55e0117d3daa1f90ad181320[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 10:31:07 2025 +0930
+
+    AC_WPNav: AC_Loiter: Fix variable axis and units
+
+[33mcommit 6f52fd52ef65914737cfeae085a7aef9c03fe899[m
+Author: David Howie <DaveHowie@github.com>
+Date:   Thu Jul 31 09:11:32 2025 -0400
+
+    Tools: Add All-Vehicles Values option to param_parse.py
+
+[33mcommit 549e40ae7b44404005f305529e17ba9c45187ec3[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Wed Jul 30 14:45:35 2025 +1000
+
+    Plane: add comment on speed scalar calculation
+    
+     it needs to be a constant so that when the user changes TRIM_THROTTLE (eg. via DO_CHANGE_SPEED or via the parameter) that it doesn't change the tuning of their PID loops by changing the speed scaler. The aircraft could either start oscillating badly or could become very sluggish in control
+
+[33mcommit 8d3c52ccb2413e26315fe30a1a29f1e5a05bb2aa[m
+Author: rubenp02 <rperez@ventorinnovations.es>
+Date:   Tue Jan 14 12:14:11 2025 +0100
+
+    Plane: Add climb slope minimum height parameter
+    
+    Slope treatment for a flight leg was conditioned to a minimum height of
+    20m (which was a hardcoded value and only documented in a comment in the
+    code), below which an immediate altitude change was performed for that
+    leg. This caused unpredictable results for flight plans with waypoints
+    at exactly 20m followed by a climb, as the aircraft could, depending on
+    chance, be above or below the height demand, resulting in very different
+    trajectories.
+    
+    This commit addresses that issue with the following changes:
+    - Added a parameter to control the minimum height at which a gradual
+      climb slope can be performed. This documents the original feature and
+      retains the safety aspect of it.
+    - Changed the behavior when below said minimum height to only
+      immediately climb up to the safe height, regaining the intended climb
+      slope afterwards. This leverages existing code for recalculating climb
+      slopes, provides a good balance between safety and following the
+      flight plan as intended, and fixes the core issue of different
+      trajectories being taken based on random external factors.
+
+[33mcommit 7596555099e39cf13cb327c14bec6b5c116d0f78[m
+Author: rubenp02 <rperez@ventorinnovations.es>
+Date:   Mon Feb 17 12:49:18 2025 +0100
+
+    Plane: Fix crash false positive on shake to launch
+    
+    Fixed a bug where, if the "shake to launch" functionality is configured,
+    a crash would instantly be detected after the final acceleration event.
+    The issue occurred because if a minimum acceleration threshold was set,
+    a crash was detected if the aircraft wasn't flying immediately after
+    reaching that threshold. This holds for single event acceleration
+    launches but usually not when "shaking to launch".
+
+[33mcommit 207106fa6274cc13d8678aad4f834a6c3d03b625[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Thu Apr 16 13:37:16 2020 +1000
+
+    SITL: SIM_Vicon: add usage information
+
+[33mcommit 8afb9e2541dfc33b22206812bf27b6cc9d331a6a[m
+Author: James O'Shannessy <12959316+joshanne@users.noreply.github.com>
+Date:   Thu Jan 9 07:37:13 2025 +1100
+
+    uploader.py: Update to support reading bootloader software version
+    
+    Supports both ArduPilot and PX4 implementation of reading bootloader software version.
+
+[33mcommit 5f76ae9e331c9cbd2e363e0c107dc68eafffc7a9[m
+Author: James O'Shannessy <12959316+joshanne@users.noreply.github.com>
+Date:   Thu Jan 9 07:36:29 2025 +1100
+
+    Bootloader: Add bootloader version reporting to the bootloader
+
+[33mcommit ef527282212175405f830c10cc1a8e4f36cf796b[m
+Author: Shiv Tyagi <shivtyagi3015@gmail.com>
+Date:   Wed Jul 30 10:57:49 2025 +0530
+
+    Tools: add  AP_PERIPH_AIRSPEED_ENABLED as a build option
+
+[33mcommit adf710149c8b2aa01d41723ba4b1f961d3568009[m
+Author: Shiv Tyagi <shivtyagi3015@gmail.com>
+Date:   Wed Jul 30 08:34:15 2025 +0530
+
+    Tools: add  AP_PERIPH_RPM_ENABLED as a build option
+
+[33mcommit e7653551b0e210bda24854c3ab013cea84e26c71[m
+Author: massout <massout113@gmail.com>
+Date:   Mon Jul 28 16:00:50 2025 +0300
+
+    AP_HAL_Linux: Two staged fix for Raspberry pi 5 "Cannot detect board-type"
+
+[33mcommit 2b8c9451475b1f29094330b347ff0d76baac6d5a[m
+Author: massout <massout113@gmail.com>
+Date:   Mon Jul 28 10:24:14 2025 +0300
+
+    AP_HAL_Linux: Fix for Raspberry pi 5 "Cannot detect board-type"
+
+[33mcommit d2cac95bea6159a85e35116afb859b22330b3d3b[m
+Author: Stephen Dade <stephen_dade@hotmail.com>
+Date:   Thu May 8 17:45:30 2025 +1000
+
+    Rover: Better handling of stopped leader in Follow mode
+
+[33mcommit 12ab5a9804838bdae53ef18185a19712ee346042[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Tue Jul 29 08:40:12 2025 +0930
+
+    AC_WPNav: AC_Circle: Address PR Feedback
+
+[33mcommit 95e78b7c54bc1cc2df4e8d85b74d0e3f397c40f8[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Tue Jul 29 08:38:53 2025 +0930
+
+    AC_WPNav: AC_Circle: Improve function internal comments
+
+[33mcommit da121418a62eae1c69319e8a32185052da6ab7d4[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 01:13:30 2025 +0930
+
+    AC_WPNav: AC_Circle: Improve function internal comments
+
+[33mcommit bf94a86c978a63c1f269abffe981c7d0477d8f4f[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 00:53:06 2025 +0930
+
+    AC_WPNav: AC_Circle: Update Function descriptions
+
+[33mcommit 6b994a6562970af0336e37ae8f880256ca2b504b[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 00:52:45 2025 +0930
+
+    AC_WPNav: AC_Circle: Improve parameter descriptions
+
+[33mcommit 6df1d293b928eab7911b984b5e85dcbc91b76134[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 00:07:07 2025 +0930
+
+    AC_WPNav: AC_Circle: Convert from cm to m
+
+[33mcommit 45be69087c800b7dd83c513955ac5fc9ade48a33[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Sat Jul 19 00:00:27 2025 +0930
+
+    AC_WPNav: AC_Circle: Fix rotation rate parameter getter
+
+[33mcommit 68a358366d094ab594630d80a19295edf75449e4[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Fri Jul 18 23:59:54 2025 +0930
+
+    AC_WPNav: AC_Circle: Move to radians internally
+
+[33mcommit f0a8e36867b3947965c9fda25fa6b874e1497878[m
+Author: Leonard Hall <leonardthall@gmail.com>
+Date:   Fri Jul 18 23:33:16 2025 +0930
+
+    AC_WPNav: AC_Circle: convert from _yaw_cd to _yaw_rad
+
+[33mcommit eda59864ae41228a104a096028e2b67da3d7f603[m
+Author: lthall <leonardthall@gmail.com>
+Date:   Fri Jul 18 19:35:22 2025 +1000
+
+    AC_WPNav: AC_Circle: Add units
+
+[33mcommit 55277a339ebf1eaeb022156d0a741146835afa22[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Tue Jul 29 09:53:29 2025 +1000
+
+    AP_Scripting: copter_terrain_brake: read aloud activation message
+
+[33mcommit 70c1468af0191885181e9023f779cf24c95caa1a[m
+Author: Randy Mackay <rmackay9@yahoo.com>
+Date:   Tue Jul 29 13:26:17 2025 +0900
+
+    AP_HAL_ChibiOS: replace CubeNode PDF with reference to CubeNode wiki
+
+[33mcommit 529bf321be2d5b60d771949a2c27c9f897e63c58[m
+Author: Thomas Watson <twatson52@icloud.com>
+Date:   Mon Jul 28 11:32:14 2025 -0500
+
+    AP_HAL: add test for snprintf and thus ftoa_engine behavior
+    
+    Ensures subnormals aren't formatted grossly wrong nor cause hangs.
+    
+    Reveals two additional bugs:
+    
+    * The requested number of digits is not always produced.
+    
+    * The precision isn't enough to distinguish every float.
+    
+    Outputs from the (nominally) original assembly implementation running on
+    a real AVR (avr-gcc 7.3.0) are included. That implementation exhibits
+    none of these flaws so it's likely they have been introduced during the
+    C port.
+    
+    Co-authored-by: Peter Barker <pbarker@barker.dropbear.id.au>
+
+[33mcommit f7cde8bf5914f23b30cc0b5f9fbb402dc2f62573[m
+Author: Thomas Watson <twatson52@icloud.com>
+Date:   Mon Jul 28 11:18:38 2025 -0500
+
+    AP_HAL: fix ftoa_engine hang with very small floats
+    
+    Subnormal floats with mantissas of 7 or less (14 before the previous
+    fix) have less digits to format than the conversion loop expects,
+    causing it to never meet the condition to exit and looping forever. This
+    cannot occur with normal floats because the implicit leading 1 always
+    produces a sufficiently large value to format.
+    
+    This causes a hang with the 12 floats closest to zero (26 before the
+    previous fix) if a suitably large precision is passed (which it is by
+    default using e.g. `%f`). Fix by exiting the conversion loop if we get
+    in the case where we can't add any more digits.
+    
+    Co-authored-by: JasonMDavey <65718912+JasonMDavey@users.noreply.github.com>
+
+[33mcommit 251dca81ffe6b9d6acf21589aae813d481347933[m
+Author: Thomas Watson <twatson52@icloud.com>
+Date:   Mon Jul 28 11:08:15 2025 -0500
+
+    AP_HAL: fix ftoa_engine formatting of subnormal values as 1/2 truth
+    
+    Subnormal values were formatted as 1/2 of their true value because it
+    was assumed the mantissa's significance corresponded to an exponent of
+    0, not the correct exponent of 1 (which represents 2x the value). Fix by
+    setting the correct exponent in this case.
+    
+    This affects the ~16.7 million floats closest to zero.
+
+[33mcommit 08b59cbcfa769def6bdec33cf411d0bc31b8a04e[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Mon Jul 28 17:18:07 2025 +1000
+
+    SRV_Channel: iterate using ARRAY_SIZE in place of constant
+
+[33mcommit d637b4663f4750f27b7d5edd47cfb606b30332c6[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Mon Jul 28 15:59:30 2025 +1000
+
+    AP_HAL: SIMState: correct iteration count across PWM output channels
+
+[33mcommit 96ebdfd828c54fd69dc5c9402dbae4ea85302780[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Mon Jul 28 14:45:37 2025 +1000
+
+    AP_HAL_ChibiOS: correct output of RCOutput::read on SimOnHardware
+    
+    we're doing writes, but not reads
+
+[33mcommit 91bb2930275047ad08ec4300a8786ee8e705ca8a[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Mon Jul 28 14:06:04 2025 +1000
+
+    Tools: sitl-on-hw.py: allow for comma-separated list of default files
+
+[33mcommit cc4b6616c190b6b0f0b51cfe4124de7cc33d55a3[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Mon Jul 28 14:05:39 2025 +1000
+
+    Tools: sitl-on-hw.py: add --debug option to get a debug build
+
+[33mcommit 9f6e98bc04e571415e7a20fa76f82522aecd3456[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Mon Jul 28 18:02:51 2025 +1000
+
+    Tools: add and use AP_SIM_VICON_ENABLED
+    
+    this doesn't compile on sim-on-hardware when debugging is enabled (stack frame too large)
+
+[33mcommit 949272a70b920ea72b92f639f0049fb72b62c023[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Mon Jul 28 18:02:51 2025 +1000
+
+    SITL: add and use AP_SIM_VICON_ENABLED
+    
+    this doesn't compile on sim-on-hardware when debugging is enabled (stack frame too large)
+
+[33mcommit c71e29afda9eb8f02f31e7ae158185825eabdf2a[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Mon Jul 28 18:02:51 2025 +1000
+
+    AP_HAL_SITL: add and use AP_SIM_VICON_ENABLED
+    
+    this doesn't compile on sim-on-hardware when debugging is enabled (stack frame too large)
+
+[33mcommit 500ece838d5ae76350a7191b9801463800ee0243[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Mon Jul 28 18:02:51 2025 +1000
+
+    AP_HAL: add and use AP_SIM_VICON_ENABLED
+    
+    this doesn't compile on sim-on-hardware when debugging is enabled (stack frame too large)
+
+[33mcommit ece5cec062cbc2310bae30c2ac1d1100f78931a2[m
+Author: Peter Barker <pbarker@barker.dropbear.id.au>
+Date:   Mon Jul 28 18:02:51 2025 +1000
+
+    AP_HAL_ChibiOS: add and use AP_SIM_VICON_ENABLED
+    
+    this doesn't compile on sim-on-hardware when debugging is enabled (stack frame too large)
+
+[33mcommit d0b73877526a8c663d12117674f6b9cfd007762a[m
+Author: Thomas Watson <twatson52@icloud.com>
+Date:   Sat Jul 26 15:25:41 2025 -0500
+
+    AP_HAL_ChibiOS: disable GPIO interrupt callbacks in bootloader build
+    
+    Saves several hundred bytes by not including unused ISRs.
+
+[33mcommit e3a7e04aaf769354e7abc79c6f2234b8596ff617[m
+Author: Thomas Watson <twatson52@icloud.com>
+Date:   Sat Jul 26 15:07:23 2025 -0500
+
+    Tools/AP_Bootloader: remove unnecessary commented out optimize pragmas
+
+[33mcommit 3759417b02b14c5d8ada55726fdeb3d2f552ec63[m
+Author: Thomas Watson <twatson52@icloud.com>
+Date:   Sat Jul 26 14:46:59 2025 -0500
+
+    Tools/AP_Bootloader: keep constant responses in flash
+
+[33mcommit fecf30eee77f48b83b88933916b3c9bc4c43f09b[m
+Author: Thomas Watson <twatson52@icloud.com>
+Date:   Sat Jul 26 14:52:41 2025 -0500
+
+    Tools/AP_Bootloader: use `cout_word` for relevant `cout`
+
+[33mcommit 6d8390bc35a5d3fc0ceaf11bd9b06060edda723a[m
+Author: Thomas Watson <twatson52@icloud.com>
+Date:   Sat Jul 26 14:37:41 2025 -0500
+
+    Tools/AP_Bootloader: remove unnecessary `volatile` on command var
+    
+    Variable isn't accessed from another thread/ISR nor has its pointer
+    used.
